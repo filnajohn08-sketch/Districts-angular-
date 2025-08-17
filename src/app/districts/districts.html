@@ -1,0 +1,7 @@
+<h1 class="heading">Districts of Kerala</h1>
+<div class="district-container">
+  <div class="district-card" *ngFor="let district of districts">
+    <img [src]="district.image" [alt]="district.name">
+    <h2>{{ district.name }}</h2>
+  </div>
+</div>

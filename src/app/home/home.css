@@ -1,0 +1,17 @@
+.home-container {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.content {
+  position: absolute;
+  bottom: 20px; /* push it near the bottom */
+  left: 50%;
+  transform: translateX(-50%);
+}
